@@ -1,6 +1,6 @@
 ---
 title: Prompt Injection Tester
-emoji: �️
+emoji: 🔒
 colorFrom: red
 colorTo: yellow
 sdk: gradio
